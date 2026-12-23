@@ -11,7 +11,7 @@ spack:
   - _spack-version: ['1.1']
   # Release database provenance information - packages for inclusion into the database, and packages just for injection into the modules
   - _provenance: [ancoms-roms]
-  - _injection: [openmpi]
+  - _injection: []
   specs:
   - coastri-roms
   packages:
@@ -47,6 +47,12 @@ spack:
   view: true
   concretizer:
     unify: true
+  modules:
+    default:
+      tcl:
+        include:
+        - coastri-roms
+        - ancoms-roms
   repos:
     access_spack_packages:
       git: https://github.com/ACCESS-NRI/access-spack-packages.git
